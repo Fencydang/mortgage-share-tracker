@@ -100,3 +100,24 @@
 
 **What confused me / my own words**
 - _(to write myself)_
+
+---
+
+## 2026-12-18 · M5 Publish
+
+**What I did**
+- Wrote `docs/methodology.md`: scope, sources, data model, definitions, rate phase rule, data issues, revisions, checks, limits.
+- Wrote `README.md`: business problem, key findings, recommendations, data, data model, how to run, limits, how this was built.
+- Turned on GitHub Pages (branch `main`, folder `/docs`). Live dashboard: https://fencydang.github.io/mortgage-share-tracker/
+
+**Key concepts**
+- GitHub Pages serves static files from the repo for free (public repos), so a Plotly HTML page works as a live demo with no server.
+- A README for recruiters leads with the business question and decision, then findings, then tools.
+- A methodology page makes every number checkable: definitions, data issues, how they were handled, what the analysis cannot say.
+- Honest attribution: data licence (APRA, CC BY 3.0 AU, no endorsement) and how the project was built (with Claude Code).
+
+**Problems and fixes**
+- Pages only works on public repos on a free account; checked the repo was public before turning it on.
+
+**What confused me / my own words**
+- _(to write myself)_
