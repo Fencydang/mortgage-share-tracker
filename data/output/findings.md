@@ -39,17 +39,18 @@ Phases 1 and 3 are only 2 to 3 months long, so share changes in them are small a
    with investment lending up 3.2 pp.
 
 4. **Some large moves are mergers, not customer switching.** Bank of Queensland's +1.37 pp in phase 5 matches
-   ME Bank (1.28% share) leaving the data in January 2022. Heritage Bank (0.40%) stopped reporting in
-   February 2023 and its share moved to Heritage and People's Choice. Citigroup (0.41%) stopped reporting in
-   May 2022. These moves should be separated from organic gains when comparing banks.
+   ME Bank (1.28% share) leaving the data in January 2022. Heritage Bank (0.40%) and Greater Bank (0.24%)
+   stopped reporting in February 2023; their shares moved to Heritage and People's Choice and to Newcastle
+   Greater Mutual Group. Citigroup (0.41%) stopped reporting in May 2022 and Qudos Mutual (0.20%) in June 2025.
+   These moves should be separated from organic gains when comparing banks.
 
-5. **Persona: Bendigo and Adelaide Bank.** Its share of ADI housing loans rose from 2.37% (Mar 2019) to 2.85%
-   (Apr 2022), then fell to 2.55% (Oct 2026). It lost share in the 2022 to 2024 hiking phase (-0.15 pp), the
+5. **Persona: Bendigo and Adelaide Bank.** Its share of ADI housing loans rose from 2.37% (Mar 2019) to a peak
+   of 2.86% (May 2022), then fell to 2.55% (Oct 2026). It lost share in the 2022 to 2024 hiking phase (-0.15 pp), the
    2025 cutting phase (-0.21 pp) and the 2026 hiking phase (-0.05 pp).
-   - Investment housing: 2.49% (Apr 2022) to 1.82% (Oct 2026), the steepest fall of its three segments.
+   - Investment housing: 2.47% (May 2022) to 1.82% (Oct 2026), the steepest fall of its three segments.
      Investment loans are 23% of its own housing book, against 33% for the ADI system.
-   - Owner-occupied housing: 3.03% to 2.90% over the same period, a smaller fall. Rank 7 in Oct 2026.
-   - Household deposits: 3.19% to 2.87%. Rank 7 in Oct 2026. Its household deposits equal 0.81 of its housing
+   - Owner-occupied housing: 3.05% to 2.90% over the same period, a smaller fall. Rank 7 in Oct 2026.
+   - Household deposits: 3.15% to 2.87%. Rank 7 in Oct 2026. Its household deposits equal 0.81 of its housing
      loans, the highest ratio among the eight largest housing lenders.
    - Loan-to-deposit ratio: 1.11 in Oct 2026 (1.17 in Mar 2019), the same level as Commonwealth Bank.
 

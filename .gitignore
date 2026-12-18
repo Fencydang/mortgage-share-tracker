@@ -11,3 +11,6 @@ data/tracker.db
 
 # macOS system files
 .DS_Store
+
+# Claude Code local settings (dev server config), not part of the project
+.claude/
