@@ -1,0 +1,13 @@
+# Python virtual environment: each person creates their own with requirements.txt
+.venv/
+
+# Python cache files, created automatically when scripts run
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# SQLite database: rebuilt from data/raw/ by src/02_build_db.py
+data/tracker.db
+
+# macOS system files
+.DS_Store
